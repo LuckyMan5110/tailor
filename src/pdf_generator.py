@@ -55,6 +55,7 @@ def _build_styles():
         spaceAfter=4,
         leading=24,
     )
+    
     contact_style = ParagraphStyle(
         "Contact",
         parent=base["Normal"],
@@ -65,6 +66,7 @@ def _build_styles():
         leading=13,
         textColor=colors.HexColor("#444444"),
     )
+
     section_style = ParagraphStyle(
         "Section",
         parent=base["Normal"],
@@ -75,6 +77,7 @@ def _build_styles():
         textColor=colors.black,
         leading=13,
     )
+
     job_role_style = ParagraphStyle(
         "JobRole",
         parent=base["Normal"],
@@ -83,6 +86,7 @@ def _build_styles():
         spaceAfter=0,
         leading=14,
     )
+
     job_meta_style = ParagraphStyle(
         "JobMeta",
         parent=base["Normal"],
@@ -92,6 +96,7 @@ def _build_styles():
         leading=13,
         textColor=colors.HexColor("#555555"),
     )
+    
     bullet_style = ParagraphStyle(
         "Bullet",
         parent=base["Normal"],
@@ -102,6 +107,7 @@ def _build_styles():
         firstLineIndent=0,
         spaceAfter=2,
     )
+
     body_style = ParagraphStyle(
         "Body",
         parent=base["Normal"],
@@ -110,6 +116,7 @@ def _build_styles():
         leading=14,
         spaceAfter=3,
     )
+    
     date_right_style = ParagraphStyle(
         "DateRight",
         parent=base["Normal"],
